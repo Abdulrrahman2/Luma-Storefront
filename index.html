@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luma — a fresh, modern fashion storefront.">
+  <title>Luma — Everyday Style, Made Simple</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Free shipping on orders over $75 <span>✦</span> Easy 30-day returns</div>
+  <header class="site-header">
+    <div class="header-top container">
+      <a class="brand" href="#" aria-label="Luma home">luma<span>.</span></a>
+      <form class="search-box" id="searchForm" role="search">
+        <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+        <button aria-label="Search">⌕</button>
+      </form>
+      <div class="header-actions">
+        <a href="#support" class="support-link"><span class="support-icon">♡</span><span><small>Need help?</small><b>We're here for you</b></span></a>
+        <button class="icon-button cart-trigger" id="cartOpen" aria-label="Open shopping cart">♧ <span class="cart-count" id="cartCount">0</span></button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav class="main-nav" id="mainNav">
+      <div class="container nav-inner">
+        <a class="nav-category" href="#categories">☷ <span>Shop categories</span></a>
+        <div class="nav-links">
+          <a class="active" href="#">Home</a><a href="#products">Shop</a><a href="#process">How it works</a><a href="#stories">Journal</a><a href="#about">About</a><a href="#support">Contact</a>
+        </div>
+        <div class="nav-note"> </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> THE NEW SEASON EDIT</span>
+        <h1>Find your<br><em>everyday</em> favorite.</h1>
+        <p>Thoughtful pieces, effortless style. Explore a considered collection made for the way you live.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#products">Explore collection <span>↗</span></a><a class="text-link" href="#about">Our story <span>→</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><b>A</b><b>M</b><b>J</b></div><span><strong>4.9/5</strong> from 2,000+ happy shoppers</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85" alt="Friends browsing a fashion collection">
+        
+        <div class="hero-index">01 <span>/ 03</span></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefit-grid">
+        <article><span class="benefit-icon">♡</span><div><b>Free delivery</b><p>On orders over $75</p></div></article>
+        <article><span class="benefit-icon">♡</span><div><b>Here to help</b><p>Friendly support, always</p></div></article>
+        <article><span class="benefit-icon">↺</span><div><b>Easy returns</b><p>30 days to decide</p></div></article>
+        <article><span class="benefit-icon">♡</span><div><b>Safe checkout</b><p>Secure payment options</p></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="categories">
+      <div class="section-heading"><div><span class="eyebrow">FIND YOUR FIT</span><h2>Browse by <em>category</em></h2></div><a class="text-link" href="#products">View all categories →</a></div>
+      <div class="category-grid">
+        <a class="category-card" href="#products" data-category="Clothing"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Clothing collection"><span>01</span><h3>Clothing</h3><b>Explore ↗</b></a>
+        <a class="category-card" href="#products" data-category="Accessories"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80" alt="Accessories collection"><span>02</span><h3>Accessories</h3><b>Explore ↗</b></a>
+        <a class="category-card" href="#products" data-category="Footwear"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80" alt="Footwear collection"><span>03</span><h3>Footwear</h3><b>Explore ↗</b></a>
+        <a class="category-card" href="#products" data-category="Essentials"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Everyday essentials"><span>04</span><h3>Essentials</h3><b>Explore ↗</b></a>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow">A LITTLE SOMETHING FOR YOU</span><h2>Our featured <em>collection</em></h2></div><p>Pieces you'll reach for, season after season.</p></div>
+        <div class="product-toolbar">
+          <div class="tabs" role="tablist" aria-label="Product filters">
+            <button class="tab active" data-filter="all" role="tab" aria-selected="true">Best sellers</button>
+            <button class="tab" data-filter="new" role="tab" aria-selected="false">New arrivals</button>
+            <button class="tab" data-filter="sale" role="tab" aria-selected="false">On sale</button>
+          </div>
+          <span class="results-count" id="resultsCount">Showing 8 products</span>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-type="best" data-category="Clothing" data-name="Linen blend shirt" data-price="48">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=650&q=80" alt="Linen blend shirt"><span class="badge">Bestseller</span><button class="quick-add" data-add="1">Add to bag +</button><button class="wish" aria-label="Add Linen blend shirt to wishlist">♡</button></div>
+            <div class="product-info"><div><h3>Linen blend shirt</h3><p>Soft sand · Relaxed fit</p></div><strong>$48.00</strong></div><div class="rating">★★★★★ <span>(28)</span></div>
+          </article>
+          <article class="product-card" data-type="new" data-category="Clothing" data-name="The everyday knit" data-price="62">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=650&q=80" alt="The everyday knit"><span class="badge badge-new">Just in</span><button class="quick-add" data-add="2">Add to bag +</button><button class="wish" aria-label="Add The everyday knit to wishlist">♡</button></div>
+            <div class="product-info"><div><h3>The everyday knit</h3><p>Oatmeal · Easy layer</p></div><strong>$62.00</strong></div><div class="rating">★★★★★ <span>(16)</span></div>
+          </article>
+          <article class="product-card" data-type="sale" data-category="Accessories" data-name="Weekend carry-all" data-price="35">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=650&q=80" alt="Weekend carry-all bag"><span class="badge badge-sale">-25%</span><button class="quick-add" data-add="3">Add to bag +</button><button class="wish" aria-label="Add Weekend carry-all to wishlist">♡</button></div>
+            <div class="product-info"><div><h3>Weekend carry-all</h3><p>Warm tan · Everyday bag</p></div><strong>$35.00 <del>$47</del></strong></div><div class="rating">★★★★★ <span>(42)</span></div>
+          </article>
+          <article class="product-card" data-type="best" data-category="Footwear" data-name="City walk sneakers" data-price="74">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=650&q=80" alt="City walk sneakers"><span class="badge">Popular</span><button class="quick-add" data-add="4">Add to bag +</button><button class="wish" aria-label="Add City walk sneakers to wishlist">♡</button></div>
+            <div class="product-info"><div><h3>City walk sneakers</h3><p>Cloud white · All day comfort</p></div><strong>$74.00</strong></div><div class="rating">★★★★★ <span>(35)</span></div>
+          </article>
+          <article class="product-card" data-type="new" data-category="Clothing" data-name="Sunday cotton tee" data-price="29">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=650&q=80" alt="Sunday cotton tee"><span class="badge badge-new">Just in</span><button class="quick-add" data-add="5">Add to bag +</button><button class="wish" aria-label="Add Sunday cotton tee to wishlist">♡</button></div>
+            <div class="product-info"><div><h3>Sunday cotton tee</h3><p>Clean white · Organic cotton</p></div><strong>$29.00</strong></div><div class="rating">★★★★★ <span>(19)</span></div>
+          </article>
+          <article class="product-card" data-type="sale" data-category="Accessories" data-name="Everyday sunglasses" data-price="24">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=650&q=80" alt="Everyday sunglasses"><span class="badge badge-sale">-20%</span><button class="quick-add" data-add="6">Add to bag +</button><button class="wish" aria-label="Add Everyday sunglasses to wishlist">♡</button></div>
+            <div class="product-info"><div><h3>Everyday sunglasses</h3><p>Tortoise · UV protection</p></div><strong>$24.00 <del>$30</del></strong></div><div class="rating">★★★★★ <span>(31)</span></div>
+          </article>
+          <article class="product-card" data-type="best" data-category="Essentials" data-name="Soft touch scarf" data-price="32">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=650&q=80" alt="Soft touch scarf"><span class="badge">Staff pick</span><button class="quick-add" data-add="7">Add to bag +</button><button class="wish" aria-label="Add Soft touch scarf to wishlist">♡</button></div>
+            <div class="product-info"><div><h3>Soft touch scarf</h3><p>Natural cream · Cozy feel</p></div><strong>$32.00</strong></div><div class="rating">★★★★★ <span>(12)</span></div>
+          </article>
+          <article class="product-card" data-type="new" data-category="Footwear" data-name="Classic leather slides" data-price="56">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1562273138-f46be4ebdf33?auto=format&fit=crop&w=650&q=80" alt="Classic leather slides"><span class="badge badge-new">Just in</span><button class="quick-add" data-add="8">Add to bag +</button><button class="wish" aria-label="Add Classic leather slides to wishlist">♡</button></div>
+            <div class="product-info"><div><h3>Classic leather slides</h3><p>Mocha · Minimal design</p></div><strong>$56.00</strong></div><div class="rating">★★★★★ <span>(22)</span></div>
+          </article>
+        </div>
+        <div class="center-action"><a class="button button-outline" href="#categories">Explore all products <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="process-section section" id="process"><div class="container">
+      <div class="section-heading"><div><span class="eyebrow">SHOP WITH CONFIDENCE</span><h2>Simple from start <em>to finish</em></h2></div><p>A thoughtful shopping experience, every step of the way.</p></div>
+      <div class="process-grid">
+        <article><span>01</span><div class="process-icon">♡</div><h3>Discover</h3><p>Find pieces that fit your style and make everyday dressing feel easy.</p></article>
+        <article><span>02</span><div class="process-icon">♡</div><h3>Choose</h3><p>Take your time, explore the details, and pick what feels right.</p></article>
+        <article><span>03</span><div class="process-icon">♡</div><h3>Checkout</h3><p>Enjoy a simple, secure checkout with clear order information.</p></article>
+        <article><span>04</span><div class="process-icon">♡</div><h3>Enjoy</h3><p>Your new favorites are on their way. We'll keep you updated.</p></article>
+      </div>
+    </div></section>
+
+    <section class="deal container">
+      <div class="deal-image"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85" alt="Seasonal fashion editorial"></div>
+      <div class="deal-copy"><span class="eyebrow">A LITTLE TREAT</span><h2>Good things<br>don't <em>wait.</em></h2><p>Make room for something new. Enjoy a special seasonal offer on selected favorites.</p><div class="countdown" id="countdown"><div><b id="days">02</b><small>Days</small></div><i>:</i><div><b id="hours">12</b><small>Hours</small></div><i>:</i><div><b id="minutes">45</b><small>Minutes</small></div><i>:</i><div><b id="seconds">00</b><small>Seconds</small></div></div><a class="button button-dark" href="#products">Shop the edit <span>↗</span></a><small class="deal-note">Demo promotion · No real purchase required</small></div>
+    </section>
+
+    <section class="section container trending">
+      <div class="section-heading"><div><span class="eyebrow">LOVED RIGHT NOW</span><h2>Trending <em>favorites</em></h2></div><a class="text-link" href="#products">Shop the collection →</a></div>
+      <div class="trend-strip"><div><span>01 / MOST LOVED</span><h3>Everyday pieces.<br>Extraordinary feeling.</h3><a href="#products">Find your favorite ↗</a></div><img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1100&q=85" alt="Neutral wardrobe collection"></div>
+    </section>
+
+    <section class="testimonial-section section" id="stories"><div class="container testimonial-wrap">
+      <span class="eyebrow">KIND WORDS</span><h2>A little love from<br><em>our community.</em></h2>
+      <div class="quote-mark"></div><blockquote id="quoteText">The quality is even better than I expected. Everything feels considered, comfortable, and easy to style. I'll definitely be back.</blockquote>
+      <div class="quote-author"><div class="author-avatar">S</div><div><b id="quoteName">Sophie M.</b><small>Verified customer · Sample review</small></div></div>
+      <div class="quote-controls"><button id="prevQuote" aria-label="Previous review">←</button><span id="quoteNumber">01 / 03</span><button id="nextQuote" aria-label="Next review">→</button></div>
+    </div></section>
+
+    <section class="section container blog" id="about">
+      <div class="section-heading"><div><span class="eyebrow">THE LUMA JOURNAL</span><h2>Notes on <em>everyday style</em></h2></div><a class="text-link" href="#support">Read the journal →</a></div>
+      <div class="blog-grid">
+        <article><a href="#support" class="blog-image"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Fashion styling inspiration"></a><span>STYLE NOTES · 5 MIN READ</span><h3>Building a wardrobe that feels like you</h3><a href="#support">Read article ↗</a></article>
+        <article><a href="#support" class="blog-image"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="A curated clothing rack"></a><span>THE EDIT · 4 MIN READ</span><h3>Small details, a more thoughtful outfit</h3><a href="#support">Read article ↗</a></article>
+        <article><a href="#support" class="blog-image"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="Modern casual fashion"></a><span>GOOD TO KNOW · 6 MIN READ</span><h3>Care tips to keep your favorites longer</h3><a href="#support">Read article ↗</a></article>
+      </div>
+    </section>
+
+    <section class="newsletter"><div class="container newsletter-inner"><div><span class="eyebrow">A NOTE FROM US</span><h2>Good things in<br><em>your inbox.</em></h2><p>Sign up for new arrivals, thoughtful edits, and a little something for your first order.</p></div><form id="newsletterForm" class="newsletter-form"><label for="emailInput">Your email address</label><div><input id="emailInput" type="email" placeholder="you@example.com" required><button type="submit" aria-label="Subscribe">Join us ↗</button></div><small>By subscribing, you agree to receive Luma updates. Demo form only.</small></form></div></section>
+  </main>
+
+  <footer class="site-footer" id="support"><div class="container footer-grid">
+    <div class="footer-brand"><a class="brand" href="#">luma<span>.</span></a><p>Thoughtful everyday style, made to move with you. Find pieces you'll love wearing again and again.</p><div class="socials"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Pinterest">p</a><a href="#" aria-label="Facebook">f</a></div></div>
+    <div><h3>Explore</h3><a href="#categories">Categories</a><a href="#products">New arrivals</a><a href="#products">Best sellers</a><a href="#stories">Journal</a></div>
+    <div><h3>Customer care</h3><a href="#support">Delivery information</a><a href="#support">Returns & exchanges</a><a href="#support">FAQs</a><a href="mailto:hello@luma.example">Contact us</a></div>
+    <div><h3>Say hello</h3><p>Questions? We'd love to hear from you.</p><a href="mailto:hello@luma.example">hello@luma.example</a><p>Monday–Friday<br>9:00 AM – 5:00 PM</p></div>
+  </div><div class="container footer-bottom"></div></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-head"><h2>Your bag <span id="drawerCount">(0)</span></h2><button id="cartClose" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart">Your bag is waiting for something lovely.</div></div>
+    <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div><button class="button button-dark checkout-button" id="checkoutButton">Continue to checkout ↗</button><small>Demo store: checkout is not connected to payments.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
